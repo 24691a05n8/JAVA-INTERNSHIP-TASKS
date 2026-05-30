@@ -1,0 +1,3 @@
+Welcome to CODTECH Internship.
+This is a File Handling Utility Program.
+File modified successfully.
